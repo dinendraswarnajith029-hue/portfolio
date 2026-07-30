@@ -47,14 +47,7 @@ const Contact = () => {
                     <span className="cl-value">dinendraswarnajith029@gmail.com</span>
                   </div>
                 </a>
-                <a href="tel:+94701284460" className="contact-link" id="contact-phone-link">
-                  <div className="cl-icon phone-icon"><i className="fas fa-phone"></i></div>
-                  <div className="cl-text">
-                    <span className="cl-label">Phone</span>
-                    <span className="cl-value">+94 70 128 4460</span>
-                  </div>
-                </a>
-                <a href="https://github.com/dinendraswarnajith029-hue" target="_blank" rel="noreferrer" className="contact-link" id="contact-github-link">
+<a href="https://github.com/dinendraswarnajith029-hue" target="_blank" rel="noreferrer" className="contact-link" id="contact-github-link">
                   <div className="cl-icon github-icon"><i className="fab fa-github"></i></div>
                   <div className="cl-text">
                     <span className="cl-label">GitHub</span>
