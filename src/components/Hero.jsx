@@ -162,10 +162,6 @@ const Hero = () => {
           </div>
           <div className="hero-stats">
             <div className="stat-item glass-card">
-              <span className="stat-num">4+</span>
-              <span className="stat-label">Years Coding</span>
-            </div>
-            <div className="stat-item glass-card">
               <span className="stat-num">10+</span>
               <span className="stat-label">Projects</span>
             </div>
