@@ -134,9 +134,6 @@ const Hero = () => {
             <a href="mailto:dinendraswarnajith029@gmail.com" id="hero-email" aria-label="Email">
               <i className="fas fa-envelope"></i>
             </a>
-            <a href="tel:+94701284460" id="hero-phone" aria-label="Phone">
-              <i className="fas fa-phone"></i>
-            </a>
           </div>
         </div>
 
