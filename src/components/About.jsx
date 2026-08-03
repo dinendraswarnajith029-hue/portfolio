@@ -76,10 +76,6 @@ const About = () => {
             <a href="mailto:dinendraswarnajith029@gmail.com">dinendraswarnajith029@gmail.com</a>
           </div>
           <div className="info-pill">
-            <i className="fas fa-phone"></i>
-            <a href="tel:+94701284460">+94 70 128 4460</a>
-          </div>
-          <div className="info-pill">
             <i className="fab fa-linkedin"></i>
             <a href="https://www.linkedin.com/in/dinendra-swarnajith-867342386" target="_blank" rel="noreferrer">LinkedIn</a>
           </div>
